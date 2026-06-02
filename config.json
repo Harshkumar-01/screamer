@@ -1,0 +1,12 @@
+{
+  "selected_sound": "custom_1780422924",
+  "volume": 80,
+  "delay_seconds": 2,
+  "custom_sounds": [
+    {
+      "id": "custom_1780422924",
+      "name": "bete_mauj_kardi",
+      "path": "C:\\Users\\lalan\\OneDrive\\Desktop\\screamer\\assets\\sounds\\bete_mauj_kardi.mp3"
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+# Caches & System files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.ipynb_checkpoints
+Thumbs.db
+desktop.ini
+
+# IDEs & Editor configs
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.swp
+
+# Agent workspace data
+.gemini/
+antigravity/
+
+# Virtual Environments
+.venv/
+venv/
+ENV/
+env/
+
+# Build artifacts (PyInstaller / etc)
+build/
+dist/
